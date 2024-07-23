@@ -1,5 +1,5 @@
 Welcome to the tbomb wiki!
-DAY 4- TBomb
+DAY 3- TBomb
  STEP 1: GO TO PARROT 
 ![parrot -tbomb](https://github.com/user-attachments/assets/6e66f56a-f4e9-4c5d-aed4-094352428dfb)
 STEP 2: SEARCH TBOMB GITHUB IN PARROT FIREFOX AND COPY THE CODE
